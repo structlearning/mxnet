@@ -1,0 +1,4 @@
+model:
+    name: 'GFNET'
+    classPath: 'models.GFNET_baseline'
+    num_repeat: 20

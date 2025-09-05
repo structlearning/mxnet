@@ -1,0 +1,4 @@
+model:
+    name: 'EGNORIG'
+    classPath:  'models.EGNORIG_baseline'
+    decoder_steps: 1

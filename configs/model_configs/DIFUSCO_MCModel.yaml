@@ -1,0 +1,5 @@
+model:
+    name: 'DIFUSCO_MCModel'
+    classPath: 'models.DIFUSCO_baselines'
+    diffusion_type: 'gaussian'
+    parallel_sampling: 4

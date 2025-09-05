@@ -1,0 +1,5 @@
+model:
+    name: 'IsoNet_clique'
+    classPath: 'models.IsoNet_clique'
+    sinkhorn_temp: 0.1
+    sinkhorn_num_iters: 20

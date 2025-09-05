@@ -1,0 +1,4 @@
+model:
+    name: 'NNB'
+    hmap_heuristic: 'node_degree'
+    decoder_heuristic: 'erdos_nsfe'

@@ -1,0 +1,6 @@
+model:
+    name: 'REINFORCE'
+    classPath: 'models.SFE_baselines'
+    depths: 8
+    widths: 64
+    problem: 'clique_4thpower'

@@ -1,0 +1,13 @@
+model:
+    name: 'NANL_FF_clique_hard_MSS'
+    classPath: 'models.NANL_FF_HardMSS'
+    LAMBDA: 5
+    mask_sinkhorn: True
+    delta: 1
+    gamma: 0.25
+    LAMBDA2: 1
+    sinkhorn_temp: 0.05
+    sinkhorn_num_iters: 20
+    ff_variant: 'Ac'
+    heuristic: 'gflownet_20repeat'
+    

@@ -1,0 +1,4 @@
+dataset:
+  max_node_set_size: 100
+  max_clique_size: 7
+  max_edge_set_size: 221

@@ -1,0 +1,4 @@
+model:
+    name: 'SCAT'
+    classPath:  'models.SCAT_baseline'
+    decoder_steps: 3

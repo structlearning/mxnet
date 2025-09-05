@@ -1,0 +1,40 @@
+task:
+  name: ''
+  wandb_project: ''
+  wandb_group: 
+log:
+  dir: './logs'
+
+base_dir: './'
+
+training:
+  batch_size: 20
+  device: 'cuda'
+  dropout: 0
+  learning_rate: 1e-3
+  weight_decay: 5e-4
+  num_epochs: 20000
+  seed: 0
+  run_till_early_stopping: True
+  wandb_watch: False
+  overwrite: False
+  margin: 1.0
+  loss_fn: 'loss_dual'
+  patience: 200
+  es_type: "ISO"
+
+dataset:
+  name: 'gnp'
+  path: 'data'
+  feature_type: 'One'
+  data_type: 'gmn'
+  alignment_type: 'node'
+
+model:
+  SUP: True
+  EQ: False
+  
+
+gmn:
+  filters_3: 10
+  GMN_NPROPLAYERS: 5
